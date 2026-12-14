@@ -69,3 +69,4 @@ Yes, every voice has its own drive control and tuning offset, so you can dirty t
 Analog Obsession Fiveam is an independent emulation plugin. Drum machine names and trademarks referenced belong to their respective owners. Windows 10 and Windows 11 are trademarks of Microsoft Corporation.
 
 <!-- m:66b3f898f2 -->
+
